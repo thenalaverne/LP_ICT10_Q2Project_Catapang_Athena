@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>clubs</title>
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+<style>
+body{background:#fff2f4;font-family:arial;margin:0;}
+.navbar{ background:black;color:pink;padding:15px; }
+.navbar a{color:white;margin-right:20px;text-decoration:none}
+#info{background:white;border:1px solid pink;margin-top:20px;padding:15px;white-space:pre-wrap;width:300px;}
+</style>
+</head>
+<body>
+<div class="navbar">
+<a href="homepage.html">Home</a>
+<a href="gwa.html">GWA</a>
+<a href="clubs.html">Clubs</a>
+</div>
+
+
+<h2 style="color:pink;margin-left:20px;"> School Clubs We Offer</h2>
+
+
+<div style="margin-left:20px;">
+<select id="club">
+<option>Robotics Club</option>
+<option>Dance Club</option>
+<option>Cooking Club</option>
+</select>
+
+
+<button py-click="showinfo">show</button>
+
+
+<div id="info"></div>
+</div>
+
+
+<script type="py" src="clubs.py"></script>
+</body>
+</html>

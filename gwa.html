@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>gwa calc</title>
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+<style>
+body{background:#fdeeee;font-family:arial;margin:0;}
+.navbar{ background:black;color:pink;padding:15px; }
+.navbar a{color:white;margin-right:20px;text-decoration:none}
+.box{border:2px solid pink;padding:20px;width:300px;background:white;margin:40px auto;}
+input{width:90%;padding:7px;margin:4px 0;}
+button{background:pink;border:none;width:95%;padding:10px;margin-top:8px;}
+#output{margin-top:10px;white-space:pre-wrap;background:#fff4f6;padding:10px;border:1px solid pink;}
+</style>
+</head>
+<body>
+<div class="navbar">
+<a href="homepage.html">Home</a>
+<a href="gwa.html">GWA</a>
+<a href="clubs.html">Clubs</a>
+</div>
+
+
+<div class="box">
+<h2 style="color:pink;">GWA Calc</h2>
+<input id="fname" placeholder="first name">
+<input id="lname" placeholder="last name">
+<h3 style="color:#d37a7a;">grades:</h3>
+<input id="science" type="number" placeholder="Science">
+<input id="english" type="number" placeholder="English">
+<input id="ICT" type="number" placeholder="ICT">
+<input id="math" type="number" placeholder="Math">
+<input id="filipino" type="number" placeholder="Filipino">
+<input id="PE" type="number" placeholder="PE">
+<button py-click="calculate_gwa"> calc gwa </button>
+<div id="output"></div>
+</div>
+
+
+<script type="py" src="gwa.py"></script>
+</body>
+</html>
